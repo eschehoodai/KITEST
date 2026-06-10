@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VisualFlow Studio — Engineering Art in Motion</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Space+Mono:ital@0;1&family=Syne:wght@700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/src/styles/main.css" />
+</head>
+<body>
+
+  <!-- ═══ Hero Section ═══ -->
+  <section id="hero">
+    <!-- WebGL Canvas — fluid background -->
+    <canvas id="fluid-canvas"></canvas>
+
+    <!-- Hero Content -->
+    <div class="hero-content">
+      <div class="hero-label">
+        <span class="label-dot"></span>
+        <span class="label-text">Engineering Art in Motion</span>
+      </div>
+
+      <h1 class="hero-title" id="hero-title">
+        <span class="title-line">
+          <span class="chrom-text" data-text="Visual">Visual</span>
+        </span>
+        <span class="title-line">
+          <span class="chrom-text" data-text="Flow">Flow</span>
+        </span>
+        <span class="title-line title-line-small">
+          <span class="chrom-text chrom-text-light" data-text="Studio">Studio</span>
+        </span>
+      </h1>
+
+      <p class="hero-subtitle">
+        Wir erschaffen immersive digitale Erlebnisse<br/>
+        <span class="hero-tags">
+          <span class="tag">WebGL</span>
+          <span class="tag-dot">·</span>
+          <span class="tag">CSS Animation</span>
+          <span class="tag-dot">·</span>
+          <span class="tag">SVG Morphing</span>
+        </span>
+      </p>
+
+      <div class="hero-cta">
+        <button class="btn-primary" id="hero-cta-btn">
+          <span class="btn-text">Entdecken</span>
+          <span class="btn-arrow">→</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Scroll Indicator -->
+    <div class="scroll-indicator" id="scroll-indicator">
+      <span class="scroll-label">SCROLL</span>
+      <div class="scroll-line">
+        <div class="scroll-dot"></div>
+      </div>
+    </div>
+
+    <!-- Social / Meta Sidebar -->
+    <div class="hero-sidebar">
+      <div class="sidebar-line"></div>
+      <span class="sidebar-number">01</span>
+    </div>
+  </section>
+
+  <!-- ═══ Placeholder Sections (für spätere Erweiterung) ═══ -->
+  <section id="showreel" class="next-section">
+    <div class="section-placeholder">
+      <h2>Showreel</h2>
+      <p>Portfolio — coming soon</p>
+    </div>
+  </section>
+
+  <section id="craft" class="next-section">
+    <div class="section-placeholder">
+      <h2>Our Craft</h2>
+      <p>Leistungen — coming soon</p>
+    </div>
+  </section>
+
+  <section id="contact" class="next-section">
+    <div class="section-placeholder">
+      <h2>Contact</h2>
+      <p>Let's talk — coming soon</p>
+    </div>
+  </section>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
