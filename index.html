@@ -69,14 +69,96 @@
     </div>
   </section>
 
-  <!-- ═══ Placeholder Sections (für spätere Erweiterung) ═══ -->
-  <section id="showreel" class="next-section">
-    <div class="section-placeholder">
-      <h2>Showreel</h2>
-      <p>Portfolio — coming soon</p>
+  <!-- ═══ Showreel Section ═══ -->
+  <section id="showreel">
+    <div class="showreel-header">
+      <span class="section-number-mono">02</span>
+      <h2 class="showreel-heading">Selected <span class="chrom-text chrom-text-inline" data-text="Works">Works</span></h2>
+    </div>
+
+    <!-- Pinned horizontal scroll container -->
+    <div class="showreel-sticky-wrap">
+      <div class="showreel-track" id="showreel-track">
+
+        <!-- Project 1: AETHER -->
+        <div class="project-card" data-project="aether">
+          <div class="project-number" aria-hidden="true">01</div>
+          <div class="project-visual">
+            <div class="project-image-reveal">
+              <img src="/assets/project-luxury-aether.png" alt="AETHER — Luxury Brand Project" class="project-image" />
+            </div>
+          </div>
+          <div class="project-overlay">
+            <div class="project-meta">
+              <span class="project-category">CATEGORY: BRANDING</span>
+              <span class="project-client">CLIENT: GLOBAL LUXURY</span>
+            </div>
+            <h3 class="project-title chrom-text" data-text="AETHER">AETHER</h3>
+            <p class="project-desc">Zeitlose Eleganz für eine Premium-Parfüm- &amp; Uhrenmarke. Immersives WebGL-Erlebnis mit flüssigen Übergängen.</p>
+            <button class="project-btn magnetic-btn" data-cursor="magnetic">
+              <span class="btn-label">View Project</span>
+              <span class="btn-arrow">→</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Project 2: NEON-PULSE -->
+        <div class="project-card" data-project="neonpulse">
+          <div class="project-number" aria-hidden="true">02</div>
+          <div class="project-visual">
+            <div class="project-image-reveal">
+              <img src="/assets/project-agency-neonpulse.png" alt="NEON-PULSE — Creative Agency Project" class="project-image" />
+            </div>
+          </div>
+          <div class="project-overlay">
+            <div class="project-meta">
+              <span class="project-category">CATEGORY: AGENCY</span>
+              <span class="project-client">CLIENT: CREATIVE COLLECTIVE</span>
+            </div>
+            <h3 class="project-title chrom-text" data-text="NEON-PULSE">NEON-PULSE</h3>
+            <p class="project-desc">Dynamisches Branding für eine Digitalagentur. Lively Motion Design mit liquiden Energien und pulsierenden Neon-Akzenten.</p>
+            <button class="project-btn magnetic-btn" data-cursor="magnetic">
+              <span class="btn-label">View Project</span>
+              <span class="btn-arrow">→</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Project 3: QUANTUM-CORE -->
+        <div class="project-card" data-project="quantumcore">
+          <div class="project-number" aria-hidden="true">03</div>
+          <div class="project-visual">
+            <div class="project-image-reveal">
+              <img src="/assets/project-tech-quantumcore.png" alt="QUANTUM-CORE — Tech Startup Project" class="project-image" />
+            </div>
+          </div>
+          <div class="project-overlay">
+            <div class="project-meta">
+              <span class="project-category">CATEGORY: TECHNOLOGY</span>
+              <span class="project-client">CLIENT: QUANTUM LABS</span>
+            </div>
+            <h3 class="project-title chrom-text" data-text="QUANTUM-CORE">QUANTUM-CORE</h3>
+            <p class="project-desc">Holografische Netzwerke &amp; Daten-Orchestrierung für ein bahnbrechendes Tech-Startup. Zukunft der Datenvisualisierung.</p>
+            <button class="project-btn magnetic-btn" data-cursor="magnetic">
+              <span class="btn-label">View Project</span>
+              <span class="btn-arrow">→</span>
+            </button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Progress bar -->
+    <div class="showreel-progress" id="showreel-progress">
+      <div class="progress-bar">
+        <div class="progress-fill" id="progress-fill"></div>
+      </div>
+      <span class="progress-text">0%</span>
     </div>
   </section>
 
+  <!-- ═══ Placeholder Sections (für spätere Erweiterung) ═══ -->
   <section id="craft" class="next-section">
     <div class="section-placeholder">
       <h2>Our Craft</h2>

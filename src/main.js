@@ -6,6 +6,7 @@ import FluidBackground from './effects/fluidBackground.js';
 import CursorEffect from './effects/cursorEffect.js';
 import ChromTextEffect from './effects/chromText.js';
 import ScrollIndicator from './components/scrollIndicator.js';
+import ShowreelSection from './components/showreel.js';
 
 // ── Initialise only when DOM is ready ──
 document.addEventListener('DOMContentLoaded', () => {
@@ -48,6 +49,9 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
+  // ── Showreel Section (GSAP Horizontal Scroll) ──
+  const showreel = new ShowreelSection();
+
   // ── Expose for cleanup (if needed) ──
-  window.__VFS_EFFECTS = { fluidBg, cursor, chromText, scrollIndicator };
+  window.__VFS_EFFECTS = { fluidBg, cursor, chromText, scrollIndicator, showreel };
 });
