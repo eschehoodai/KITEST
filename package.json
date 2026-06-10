@@ -9,6 +9,7 @@
     "preview": "vite preview --host"
   },
   "dependencies": {
+    "gsap": "^3.15.0",
     "three": "^0.170.0"
   },
   "devDependencies": {
